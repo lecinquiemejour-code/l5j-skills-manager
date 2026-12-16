@@ -1,6 +1,6 @@
 # Guide de démarrage : ranger tes skills en lieu sûr
 
-Ce guide accompagne le fichier `l5j-skills-manager.skill` (un paquet à ajouter à Claude) que tu as reçu par mail.
+Ce guide accompagne le fichier `l5j-skills-manager.skill` (un paquet à ajouter à Claude), que tu as téléchargé ou reçu par mail.
 
 ## Pourquoi ce guide
 
@@ -68,11 +68,12 @@ Une adresse électronique et environ 15 minutes, une seule fois. Aucune connaiss
 
 ## Étape 1 : ajouter le skill à Claude
 
-1. Télécharge le fichier `l5j-skills-manager.skill` reçu par mail.
-2. Dans Claude, ouvre la page des skills.
-3. Choisis « Importer » (ajouter un fichier), puis glisse le fichier dans la page.
+1. Récupère le fichier `l5j-skills-manager.skill` : télécharge-le depuis la page GitHub du skill, ou enregistre la pièce jointe du mail. Tu n'as pas besoin de l'ouvrir.
+2. Dans Claude, ouvre « Personnaliser », puis « Plugins ».
+3. Clique sur « Ajouter », puis sur « Téléverser un skill », et choisis le fichier.
+4. Ouvre « Personnaliser », puis « Skills », et vérifie que `l5j-skills-manager` apparaît dans la liste et qu'il est activé.
 
-C'est fait quand `l5j-skills-manager` apparaît dans ta liste.
+Les libellés peuvent varier légèrement selon la version de Claude.
 
 ## Étape 2 : demander à Claude de tout préparer
 

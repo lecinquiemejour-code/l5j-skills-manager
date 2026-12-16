@@ -2,7 +2,7 @@
 name: l5j-skills-manager
 description: Range, versionne et réinstalle les skills et les plug-ins de l'utilisateur dans son dépôt GitHub personnel, sans marketplace ni mise à jour automatique. À utiliser dès que l'utilisateur parle de sauvegarder, ranger, archiver, versionner, retrouver, restaurer, installer ou partager un skill ou un plug-in, de son dépôt ou de sa bibliothèque de skills, ou dit par exemple « range mon skill X », « mets en place mon dépôt », « qu'y a-t-il dans le dépôt », « installe le skill Y », « remets la version précédente », « donne-moi le paquet (ou le zip) du skill X pour l'envoyer à quelqu'un », même s'il ne prononce pas le mot GitHub.
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Bibliothèque de skills

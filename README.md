@@ -64,7 +64,7 @@ Le [guide de démarrage](skills/l5j-skills-manager/references/guide-demarrage.md
             ├── parcours.md         (les schémas des cas d'usage)
             └── modeles-fiches.md   (les textes déposés dans un nouveau dépôt)
 
-Version actuelle : **0.2.0**. Le bouton « History » d'un fichier affiche toutes ses versions.
+Version actuelle : **0.2.1**. Le bouton « History » d'un fichier affiche toutes ses versions.
 
 ## Licence
 
